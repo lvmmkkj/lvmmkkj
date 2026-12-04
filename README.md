@@ -17,7 +17,6 @@
 ## 🧑‍💻 Sobre mim
 
 - 🎮 Desenvolvo clients e mods para **Minecraft Java Edition** com Forge.
-- 🧩 Gosto de construir interfaces próprias: menus, HUDs editáveis e sistemas de perfis.
 
 ## 🚀 Projeto em destaque
 
@@ -36,8 +35,21 @@ Client para **Minecraft Java Edition 1.8.9 (Forge)**, totalmente em português.
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lvmmkkj&show_icons=true&hide_border=true&theme=transparent" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lvmmkkj&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais usadas" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lvmmkkj&theme=github_dark" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lvmmkkj&theme=github" alt="Estatísticas do GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lvmmkkj&theme=github_dark" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lvmmkkj&theme=github" alt="Linguagens mais usadas" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=lvmmkkj&theme=github-dark-blue&hide_border=true&locale=pt_BR" />
+    <img src="https://streak-stats.demolab.com?user=lvmmkkj&theme=default&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+  </picture>
 </p>
 
 ## 📫 Contato
