@@ -1,14 +1,18 @@
 <h1 align="center">Olá, eu sou o lvmmkkj 👋</h1>
 
 <p align="center">
-  Desenvolvedor Java focado em <b>mods para Minecraft</b>, interfaces de jogo e desempenho.
+  Desenvolvedor de <b>mods para Minecraft</b>, <b>bots para Discord</b> e <b>plugins para o Vencord</b>.<br>
+  Programo para ajudar a comunidade: ferramentas gratuitas, em português, feitas para facilitar a vida de quem joga e de quem cuida de servidores.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Kotlin%20DSL-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin DSL" />
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Minecraft%20Forge-1F1F1F?style=for-the-badge&logo=curseforge&logoColor=white" alt="Minecraft Forge" />
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
@@ -17,8 +21,11 @@
 ## 🧑‍💻 Sobre mim
 
 - 🎮 Desenvolvo clients e mods para **Minecraft Java Edition** com Forge.
+- 🤖 Crio bots para **Discord**, com níveis, economia, moderação e painel web.
+- 🧩 Faço plugins para o **Vencord** que mostram informações úteis sobre servidores, canais e usuários.
+- 💜 Meu objetivo é **ajudar os outros**: tudo o que publico é para a comunidade usar, aprender e melhorar.
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos
 
 ### [Yin Client](https://github.com/lvmmkkj/Yin-Client)
 
@@ -31,6 +38,36 @@ Client para **Minecraft Java Edition 1.8.9 (Forge)**, totalmente em português.
 - Integração com **Discord Rich Presence** e **Spotify**
 
 `Java 8` · `Forge 1.8.9` · `Gradle (Kotlin DSL)`
+
+### [PoinBot](https://www.poinbot.xyz)
+
+Bot brasileiro para **Discord** com níveis, economia, moderação e logs, mais um painel web completo.
+
+`Python` · `Discord` · `Painel web`
+
+### Série Insights para o Vencord
+
+Plugins para o [Vencord](https://vencord.dev) que mostram muito mais informação do que o Discord mostra por padrão.
+
+| Plugin | O que faz |
+| --- | --- |
+| [ServerInsights](https://github.com/lvmmkkj/serverInsights) | Informações completas de um servidor: membros, canais, cargos, emojis, boosts e segurança |
+| [ServerHealthCheck](https://github.com/lvmmkkj/serverHealthCheck) | Dá uma nota de 0 a 100 para a segurança do servidor e explica como corrigir cada problema |
+| [UserInsights](https://github.com/lvmmkkj/userInsights) | Tudo sobre um usuário: idade da conta, cargos, permissões, amizade e servidores em comum |
+| [ChannelInsights](https://github.com/lvmmkkj/channelInsights) | Atividade de um canal, quem tem acesso e quais permissões cada cargo tem |
+| [ServerTimeline](https://github.com/lvmmkkj/serverTimeline) | Linha do tempo dos seus servidores, com datas de entrada e estatísticas |
+
+`TypeScript` · `React` · `Vencord`
+
+## 🤝 Sobre o uso de IA
+
+Uso inteligência artificial (como o Claude Code) como **ferramenta de trabalho**, do mesmo jeito que uso uma IDE, o Git ou a documentação.
+Eu decido o que fazer, testo e mantenho cada projeto.
+
+Faço isso para **ajudar as pessoas**, não por prêmios nem por reconhecimento.
+Acredito que a IA veio para ajudar todo mundo a criar mais e melhor, não para tirar o trabalho de ninguém.
+
+Sugestões, correções e críticas construtivas são sempre bem-vindas. É assim que os projetos melhoram. 💜
 
 ## 📊 Estatísticas
 
@@ -60,4 +97,4 @@ Client para **Minecraft Java Edition 1.8.9 (Forge)**, totalmente em português.
   <a href="https://x.com/yngskkj"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-Ou abra uma [issue no Yin Client](https://github.com/lvmmkkj/Yin-Client/issues) para sugestões, bugs ou parcerias.
+Ou abra uma issue no projeto que você usa ([Yin Client](https://github.com/lvmmkkj/Yin-Client/issues) ou um dos plugins) para sugestões, bugs ou parcerias.
