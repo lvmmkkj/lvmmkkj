@@ -45,7 +45,7 @@ Bot brasileiro para **Discord** com níveis, economia, moderação e logs, mais 
 
 `Python` · `Discord` · `Painel web`
 
-### Série Insights para o Vencord
+### Plugins para o Vencord
 
 Plugins para o [Vencord](https://vencord.dev) que mostram muito mais informação do que o Discord mostra por padrão.
 
@@ -56,6 +56,10 @@ Plugins para o [Vencord](https://vencord.dev) que mostram muito mais informaçã
 | [UserInsights](https://github.com/lvmmkkj/userInsights) | Tudo sobre um usuário: idade da conta, cargos, permissões, amizade e servidores em comum |
 | [ChannelInsights](https://github.com/lvmmkkj/channelInsights) | Atividade de um canal, quem tem acesso e quais permissões cada cargo tem |
 | [ServerTimeline](https://github.com/lvmmkkj/serverTimeline) | Linha do tempo dos seus servidores, com datas de entrada e estatísticas |
+| [BetterRPC](https://github.com/lvmmkkj/betterRPC) | Status personalizado que se alterna sozinho, com variáveis ao vivo (música, servidor, amigos online) |
+| [VoiceTime](https://github.com/lvmmkkj/voiceTime) | Mostra quanto tempo você passa em call, por dia, servidor e canal |
+| [DraftManager](https://github.com/lvmmkkj/draftManager) | Lista as mensagens que você começou a digitar e não enviou, para abrir ou apagar |
+| [ServerNotes](https://github.com/lvmmkkj/serverNotes) | Notas privadas para cada servidor |
 
 `TypeScript` · `React` · `Vencord`
 
