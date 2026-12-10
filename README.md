@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o lvmmkkj 👋</h1>
 
 <p align="center">
-  Desenvolvedor de <b>mods para Minecraft</b>, <b>bots para Discord</b> e <b>plugins para o Vencord</b>.<br>
+  Desenvolvedor de <b>clients e mods para Minecraft</b>, <b>bots para Discord</b> e <b>plugins para o Vencord</b>.<br>
   Programo para ajudar a comunidade: ferramentas gratuitas, em português, feitas para facilitar a vida de quem joga e de quem cuida de servidores.
 </p>
 
@@ -11,6 +11,8 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Minecraft%20Forge-1F1F1F?style=for-the-badge&logo=curseforge&logoColor=white" alt="Minecraft Forge" />
+  <img src="https://img.shields.io/badge/Fabric-DBD0B4?style=for-the-badge&logoColor=black" alt="Fabric" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -20,7 +22,7 @@
 
 ## 🧑‍💻 Sobre mim
 
-- 🎮 Desenvolvo clients e mods para **Minecraft Java Edition** com Forge.
+- 🎮 Desenvolvo clients, mods e launchers para **Minecraft Java Edition**, com Forge e Fabric.
 - 🤖 Crio bots para **Discord**, com níveis, economia, moderação e painel web.
 - 🧩 Faço plugins para o **Vencord** que mostram informações úteis sobre servidores, canais e usuários.
 - 💜 Meu objetivo é **ajudar os outros**: tudo o que publico é para a comunidade usar, aprender e melhorar.
@@ -29,15 +31,24 @@
 
 ### [Yin Client](https://github.com/lvmmkkj/Yin-Client)
 
-Client para **Minecraft Java Edition 1.8.9 - 26.1**, totalmente em português.
+Client de **Minecraft Java Edition**, totalmente em português, na **1.8.9** (Forge) e nas versões novas, da
+**1.20.1 à 26.1** (Fabric). Vem com o **Yin Launcher**, que prepara o jogo sozinho, com conta Microsoft ou offline.
 
 - **50+ módulos** em quatro categorias: Desempenho, PvP, Visuais e Utilidades
-- **HUD Editor**: arraste, redimensione e personalize cada elemento
+- **HUD Editor**: arraste, mude o tamanho e alinhe cada elemento
 - **Perfis** prontos (PvP, BedWars, Desempenho…) com backup, exportação e importação
-- **Cosméticos**: capas (inclusive com imagem própria), asas, acessórios e auras
-- Integração com **Discord Rich Presence** e **Spotify**
+- **Cosméticos** com prévia: capas, asas, acessórios e auras
+- Telas do jogo no visual do client, **Discord Rich Presence** e **Spotify**
 
-`1.8.9 - 26.1`
+<p>
+  <a href="https://github.com/lvmmkkj/Yin-Client/releases/latest/download/YinLauncher-Instalador.exe"><b>Baixar</b></a> ·
+  <a href="https://lvmmkkj.github.io/Yin-Client/">Site</a> ·
+  <a href="https://github.com/lvmmkkj/Yin-Client">Repositório</a>
+</p>
+
+<a href="https://github.com/lvmmkkj/Yin-Client"><img src="https://raw.githubusercontent.com/lvmmkkj/Yin-Client/main/docs/inicio.png" alt="Tela inicial do Yin Client" width="640" /></a>
+
+`Java` · `Forge` · `Fabric` · `TypeScript` · `1.8.9 - 26.1`
 
 ### [PoinBot](https://www.poinbot.xyz)
 
