@@ -62,6 +62,11 @@ Plugins para o [Vencord](https://vencord.dev) que mostram muito mais informaçã
 | [ServerNotes](https://github.com/lvmmkkj/serverNotes) | Notas privadas para cada servidor |
 | [MessageReminders](https://github.com/lvmmkkj/messageReminders) | Botão direito numa mensagem → "Remind me" para ser lembrado dela depois |
 | [FocusMode](https://github.com/lvmmkkj/focusMode) | Timer de foco (pomodoro) que liga o Não Perturbe e mostra quanto você focou |
+| [KeywordAlerts](https://github.com/lvmmkkj/keywordAlerts) | Avisa quando alguém fala uma palavra que você escolheu em qualquer servidor |
+| [LastSeen](https://github.com/lvmmkkj/lastSeen) | Mostra quando cada amigo foi visto online pela última vez e o que jogou |
+| [GameTime](https://github.com/lvmmkkj/gameTime) | Conta quanto tempo você joga cada jogo, por dia e semana |
+| [ChannelStats](https://github.com/lvmmkkj/channelStats) | Estatísticas de um canal: quem mais fala, horários, palavras e emojis |
+| [StreakTracker](https://github.com/lvmmkkj/streakTracker) | Ofensiva 🔥 de dias seguidos conversando com cada amigo na DM |
 
 `TypeScript` · `React` · `Vencord`
 
