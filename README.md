@@ -29,7 +29,7 @@
 
 ### [Yin Client](https://github.com/lvmmkkj/Yin-Client)
 
-Client para **Minecraft Java Edition 1.8.9 (Forge)**, totalmente em português.
+Client para **Minecraft Java Edition 1.8.9 - 26.1**, totalmente em português.
 
 - **50+ módulos** em quatro categorias: Desempenho, PvP, Visuais e Utilidades
 - **HUD Editor**: arraste, redimensione e personalize cada elemento
@@ -37,7 +37,7 @@ Client para **Minecraft Java Edition 1.8.9 (Forge)**, totalmente em português.
 - **Cosméticos**: capas (inclusive com imagem própria), asas, acessórios e auras
 - Integração com **Discord Rich Presence** e **Spotify**
 
-`Java 8` · `Forge 1.8.9` · `Gradle (Kotlin DSL)`
+`1.8.9 - 26.1`
 
 ### [PoinBot](https://www.poinbot.xyz)
 
