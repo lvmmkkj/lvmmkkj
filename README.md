@@ -50,7 +50,7 @@ Client de **Minecraft Java Edition**, totalmente em português, na **1.8.9** (Fo
 
 `Java` · `Forge` · `Fabric` · `TypeScript` · `1.8.9 - 26.1`
 
-### [PoinBot](https://www.poinbot.xyz)
+### [Poin](https://poin.yngs.dev)
 
 Bot brasileiro para **Discord** com níveis, economia, moderação e logs, mais um painel web completo.
 
