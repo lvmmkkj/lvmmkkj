@@ -1,9 +1,6 @@
-<h1 align="center">Olá, eu sou o lvmmkkj 👋</h1>
+<h1 align="center">Quem é lucas.vmm?</h1>
 
-<p align="center">
-  Desenvolvo <b>clients e mods para Minecraft</b>, <b>bots para Discord</b> e <b>plugins para o Vencord</b>.<br>
-  Ferramentas em português, feitas para quem joga e para quem cuida de servidores.
-</p>
+**lucas.vmm** (também yngs_) é desenvolvedor brasileiro, dono da marca [yngs.dev](https://yngs.dev). Faz o [Yin Client e o Yin Launcher](https://lvmmkkj.github.io/Yin-Client/) para Minecraft, o bot [Poin](https://poin.yngs.dev) para Discord e [plugins para o Vencord](#plugins-para-o-vencord). Também cuida dos bots Cas e [Red Study](https://redstudy.yngs.dev).
 
 <p align="center">
   <a href="https://yngs.dev"><b>yngs.dev</b></a> ·
