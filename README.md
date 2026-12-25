@@ -144,3 +144,8 @@ Bot brasileiro para **Discord** com níveis, economia, moderação e logs, mais 
 </p>
 
 Ou abra uma issue no projeto que você usa ([Yin Client](https://github.com/lvmmkkj/Yin-Client/issues), [Ateliê Voxel](https://github.com/lvmmkkj/atelie-voxel/issues) ou um dos plugins) para sugestões, bugs ou parcerias.
+
+---
+
+<!-- assinatura -->
+Feito por **Lucas Vinicius de Moura Medeiros** ([lvmmkkj](https://github.com/lvmmkkj) · yngs_ · yngskkj · yangss666 · lucas.vmm) · [yngs.dev](https://yngs.dev)
