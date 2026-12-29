@@ -1,6 +1,6 @@
 <h1 align="center">Quem é lucas.vmm?</h1>
 
-**lucas.vmm** (também yngs_) é desenvolvedor brasileiro, dono da marca [yngs.dev](https://yngs.dev). Faz o [Yin Client e o Yin Launcher](https://lvmmkkj.github.io/Yin-Client/) para Minecraft, o bot [Poin](https://poin.yngs.dev) para Discord e [plugins para o Vencord](#plugins-para-o-vencord). Também cuida dos bots Cas e [Red Study](https://redstudy.yngs.dev).
+**lucas.vmm** (também yngs_) é desenvolvedor brasileiro, dono da marca [yngs.dev](https://yngs.dev). Faz o [Yin Client e o Yin Launcher](https://yin.yngs.dev) para Minecraft, o bot [Poin](https://poin.yngs.dev) para Discord e [plugins para o Vencord](#plugins-para-o-vencord). Também cuida dos bots Cas e [Red Study](https://redstudy.yngs.dev).
 
 <p align="center">
   <a href="https://yngs.dev"><b>yngs.dev</b></a> ·
@@ -23,7 +23,7 @@ O **Yin Launcher** prepara o jogo sozinho, com conta Microsoft ou offline.
 - **Discord Rich Presence** e **Spotify**
 
 <p>
-  <a href="https://github.com/lvmmkkj/Yin-Client/releases/latest/download/YinLauncher-Instalador.exe"><b>Baixar</b></a> ·
+  <a href="https://github.com/lvmmkkj/Yin-Releases/releases/latest/download/YinLauncher-Instalador.exe"><b>Baixar</b></a> ·
   <a href="https://yin.yngs.dev">Site</a> ·
   <a href="https://github.com/lvmmkkj/Yin-Client">Repositório</a>
 </p>
@@ -145,4 +145,4 @@ Ou abra uma issue no projeto que você usa ([Yin Client](https://github.com/lvmm
 ---
 
 <!-- assinatura -->
-Feito por **lucas.vmm** (yngs_) · [yngs.dev](https://yngs.dev) · [Yin Client](https://lvmmkkj.github.io/Yin-Client/) · [Poin](https://poin.yngs.dev)
+Feito por **lucas.vmm** (yngs_) · [yngs.dev](https://yngs.dev) · [Yin Client](https://yin.yngs.dev) · [Poin](https://poin.yngs.dev)
