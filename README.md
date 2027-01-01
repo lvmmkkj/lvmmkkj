@@ -12,23 +12,25 @@
 
 ## 🚀 Projetos
 
-### [Yin Client](https://github.com/lvmmkkj/Yin-Client)
+### [Yin Client](https://yin.yngs.dev)
 
-Client de **Minecraft Java Edition** em português, na **1.8.9** (Forge) e da **1.20.1 à 26.4** (Fabric).
+Client de **Minecraft Java Edition** em português, na **1.8.9** (Forge) e da **1.20 à 26.4.1** (Fabric).
 O **Yin Launcher** prepara o jogo sozinho, com conta Microsoft ou offline.
 
-- **Módulos** de desempenho, PvP, visuais e utilidades, com **HUD Editor** e **perfis** prontos
+- **Módulos** de desempenho, PvP, visuais e utilidades, com **editor de HUD** e **perfis** prontos
+- **Minimapa** com radar (desligado em servidores que proíbem)
 - **Cosméticos** com prévia: capas, asas, acessórios e auras
-- **Yin Global**: chat entre quem usa o client em qualquer servidor, ligado ao Discord da comunidade
-- **Discord Rich Presence** e **Spotify**
+- **Yin Global**: chat entre quem usa o client, em qualquer servidor
+
+**Discord do Yin Client:** novidades, suporte, sugestões e o chat Yin Global ligado ao servidor.
 
 <p>
-  <a href="https://github.com/lvmmkkj/Yin-Releases/releases/latest/download/YinLauncher-Instalador.exe"><b>Baixar</b></a> ·
-  <a href="https://yin.yngs.dev">Site</a> ·
-  <a href="https://github.com/lvmmkkj/Yin-Client">Repositório</a>
+  <a href="https://discord.gg/jCtPp2ckgG"><b>Entrar no Discord</b></a> ·
+  <a href="https://github.com/lvmmkkj/Yin-Releases/releases/latest/download/YinLauncher-Instalador.exe">Baixar</a> ·
+  <a href="https://yin.yngs.dev">Site</a>
 </p>
 
-<a href="https://github.com/lvmmkkj/Yin-Client"><img src="https://raw.githubusercontent.com/lvmmkkj/Yin-Client/main/docs/inicio.png" alt="Tela inicial do Yin Client" width="640" /></a>
+<a href="https://yin.yngs.dev"><img src="https://yin.yngs.dev/inicio.png" alt="Tela inicial do Yin Client" width="640" /></a>
 
 ### [Ateliê Voxel](https://github.com/lvmmkkj/atelie-voxel)
 
@@ -140,7 +142,7 @@ Bot brasileiro para **Discord** com níveis, economia, moderação e logs, mais 
   <a href="https://x.com/yngskkj"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-Ou abra uma issue no projeto que você usa ([Yin Client](https://github.com/lvmmkkj/Yin-Client/issues), [Ateliê Voxel](https://github.com/lvmmkkj/atelie-voxel/issues) ou um dos plugins) para sugestões, bugs ou parcerias.
+Ou abra uma issue no projeto que você usa ([Discord do Yin Client](https://discord.gg/jCtPp2ckgG), [Ateliê Voxel](https://github.com/lvmmkkj/atelie-voxel/issues) ou um dos plugins) para sugestões, bugs ou parcerias.
 
 ---
 
