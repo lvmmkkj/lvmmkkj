@@ -15,7 +15,7 @@
 ### [Yin Client](https://yin.yngs.dev)
 
 Client de **Minecraft Java Edition** em português, na **1.8.9** (Forge) e da **1.20 à 26.4.1** (Fabric).
-O **Yin Launcher** prepara o jogo sozinho, com conta Microsoft ou offline.
+Ele prepara o jogo sozinho, com conta Microsoft ou offline.
 
 - **Módulos** de desempenho, PvP, visuais e utilidades, com **editor de HUD** e **perfis** prontos
 - **Minimapa** com radar (desligado em servidores que proíbem)
